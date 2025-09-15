@@ -1,0 +1,11 @@
+{
+  "name": "raycast",
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": {
+    "axios": "^0.27.2",
+    "chrono-node": "^2.3.8",
+    "clipboardy": "^3.0.0",
+    "viem": "^2.33.1"
+  }
+}
